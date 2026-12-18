@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Manmadharao Patibandla — software development engineer with experience in robotics, computer vision, backend and full-stack software engineering.">
+<meta name="theme-color" content="#122b2b">
+<meta property="og:title" content="Manmadharao Patibandla | Software Development Engineer">
+<meta property="og:description" content="Robotics, computer vision, backend engineering and full-stack applications.">
+<meta property="og:type" content="website">
+<title>Manmadharao Patibandla | Software Development Engineer</title>
+<style>
+:root{--ink:#172827;--muted:#52615e;--paper:#f5f4ee;--white:#fffefa;--line:#d8ddd4;--deep:#122b2b;--deep2:#193b37;--accent:#bee76b;--green:#2e604a;--radius:20px;--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;font-size:16px}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid #db963b;outline-offset:5px}
+.wrap{width:min(var(--max),calc(100% - 64px));margin:0 auto}
+.skip{position:fixed;top:0;left:0;transform:translateY(-120%);background:var(--accent);padding:14px;z-index:99;color:var(--deep)}
+.skip:focus{transform:none}
+header{background:var(--deep);color:#f7f7f0}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:86px;border-bottom:1px solid #ffffff26}
+.brand{display:flex;gap:12px;align-items:center;font-weight:750;line-height:1.2;white-space:nowrap}
+.brandmark{display:grid;place-items:center;width:40px;height:40px;border:1px solid #ffffff60;border-radius:12px;color:var(--accent);font-size:15px;letter-spacing:-1px}
+nav{display:flex;flex-wrap:wrap;gap:26px;align-items:center;font-size:14px;color:#e0e8df;font-weight:550}
+nav a:hover{color:var(--accent)}
+.navcontact{border:1px solid #ffffff65;border-radius:999px;padding:8px 16px}
+.hero{position:relative;overflow:hidden;background:var(--deep);color:white;padding:92px 0 76px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:64px;align-items:center}
+.kicker{display:flex;align-items:center;gap:10px;color:#c6d7ce;font-size:14px;font-weight:650;letter-spacing:.035em;margin:0 0 22px}
+.dot{background:var(--accent);width:9px;height:9px;border-radius:50%;box-shadow:0 0 0 5px #bee76b23;flex:none}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(42px,5.3vw,76px);line-height:1.02;letter-spacing:-.058em;margin:0 0 20px;max-width:780px;font-weight:800}
+.role{font-size:clamp(19px,2vw,25px);font-weight:650;color:var(--accent);line-height:1.35;margin-bottom:24px}
+.intro{max-width:665px;color:#d9e4df;font-size:18px;line-height:1.7;margin:0 0 30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.button{display:inline-flex;gap:10px;align-items:center;justify-content:center;border-radius:10px;padding:13px 20px;font-weight:700;line-height:1.35;border:1px solid transparent}
+.button.primary{background:var(--accent);color:var(--deep)}
+.button.secondary{border-color:#718780;color:white}
+.button:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.sidecard{background:linear-gradient(145deg,#244643,#17322f);border:1px solid #cbded13d;border-radius:24px;padding:24px;box-shadow:0 14px 32px #0002}
+.sidecard>p{color:#c6d7ce;margin:0;font-size:14px;font-weight:600}
+.sidecard h2{font-size:25px;line-height:1.25;letter-spacing:-.025em;margin:8px 0 18px}
+.sideitem{border-top:1px solid #ffffff27;padding:14px 0;display:grid;grid-template-columns:1fr;gap:3px}
+.sideitem:last-child{padding-bottom:0}
+.sideitem small{font-size:12px;letter-spacing:.05em;color:#9cb5a9;text-transform:uppercase;font-weight:700}
+.sideitem strong{font-size:15px;line-height:1.5;font-weight:600}
+.socialbar{display:flex;flex-wrap:wrap;gap:22px;margin:30px 0 0;color:#cedbd4;font-size:14px;font-weight:600}
+.socialbar a:hover{text-decoration:underline;color:white}
+.band{background:#e8eddf;border-bottom:1px solid var(--line)}
+.band .wrap{display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:18px 0}
+.band p{margin:0;font-size:13px;font-weight:700;color:var(--green)}
+.companyline{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;color:#344a42;font-size:14px;font-weight:650}
+main section{scroll-margin-top:24px}
+.section{padding:76px 0;border-bottom:1px solid var(--line)}
+.section-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:end;margin-bottom:30px}
+.eyebrow{color:var(--green);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.115em;margin-bottom:9px}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.045em;margin-bottom:0}
+.section-intro>p{max-width:600px;margin-bottom:0;color:var(--muted)}
+.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.work{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;min-width:0}
+.work.featured{grid-column:1/-1;background:var(--deep2);color:white;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:35px;padding:32px}
+.work .source{font-size:12px;font-weight:750;color:var(--green);margin-bottom:14px;letter-spacing:.045em}
+.work.featured .source{color:var(--accent)}
+.work h3{font-size:25px;line-height:1.24;letter-spacing:-.025em;margin:0 0 12px}
+.work p{color:var(--muted);margin-bottom:20px}
+.work.featured p{color:#d3e2d7}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.tag{font-size:12px;font-weight:650;background:#edf0e6;color:#365646;padding:4px 9px;border-radius:5px;line-height:1.45}
+.work.featured .tag{background:#ffffff14;color:#d9efce}
+.diagram{align-self:center;border:1px solid #ffffff2e;border-radius:14px;padding:20px;background:#0b25257a}
+.diagram p{font-size:12px;margin:0 0 12px;font-weight:650;color:#adc4b6!important}
+.diagram-flow{display:grid;gap:7px;grid-template-columns:minmax(0,1fr);text-align:left}
+.stage{border:1px solid #a6c8ac4d;border-radius:8px;padding:9px 12px;display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;align-items:center;line-height:1.35;background:#ffffff08;font-size:14px;color:#edf4e9;font-weight:600}
+.stage span:first-child{color:var(--accent);font-size:11px}
+.diagram-note{margin:12px 0 0!important;font-size:11px;font-weight:400!important;line-height:1.5}
+.experience{display:grid;gap:0}
+.job{display:grid;grid-template-columns:205px minmax(0,1fr);gap:32px;padding:26px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.when{font-weight:700;font-size:14px;color:var(--green);font-variant-numeric:tabular-nums}
+.when span{display:block;color:var(--muted);font-weight:500;font-size:13px}
+.jobrole{font-size:13px;color:var(--muted);margin:0 0 6px}
+.job h3{margin:0 0 6px;font-size:23px;line-height:1.2;letter-spacing:-.025em}
+.job p{color:var(--muted);margin:0 0 10px}
+.job ul{margin:0;padding-left:20px;display:grid;gap:6px;color:var(--muted)}
+.job ul li::marker{color:var(--green)}
+.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.skill{padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--white)}
+.skill h3{font-size:17px;margin:0 0 9px;font-weight:750;letter-spacing:-.025em}
+.skill p{font-size:14px;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px}
+.about-grid p{color:var(--muted)}
+.education{border-left:1px solid var(--line);padding-left:24px}
+.education h3{font-size:19px;line-height:1.35;margin:0 0 5px}
+.education p{margin:0 0 18px}
+footer{background:var(--deep);color:white;padding:65px 0 28px}
+.footgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:start}
+footer .eyebrow{color:var(--accent)}
+footer p{color:#c5d4cb;margin:16px 0 24px}
+footer .contact-list{display:grid;gap:12px;padding-top:8px}
+footer .contact-list a{display:flex;gap:10px;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff33;padding:11px 0;overflow-wrap:anywhere;color:#edf5eb;font-size:14px}
+footer .contact-list a:hover{color:var(--accent)}
+.copyright{font-size:12px;color:#a7b9af;border-top:1px solid #ffffff26;padding-top:20px;margin:44px 0 0}
+@media(max-width:850px){
+.wrap{width:calc(100% - 40px)}
+.hero-grid,.section-intro,.about-grid,.footgrid{grid-template-columns:1fr;gap:24px}
+.hero{padding:60px 0}
+.navbar{align-items:flex-start;flex-direction:column;gap:16px;padding:18px 0}
+nav{gap:14px 20px}
+.sidecard{max-width:640px}
+.section{padding:52px 0}
+.work.featured{grid-template-columns:1fr;gap:22px}
+.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.education{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:16px}
+}
+@media(max-width:530px){
+.wrap{width:calc(100% - 32px)}
+nav{font-size:13px;gap:10px 18px}
+.navcontact{padding:0;border:0}
+.hero{padding:46px 0}
+h1{font-size:clamp(31px,10vw,43px);overflow-wrap:normal}
+.intro{font-size:16px}
+.button{padding:12px 14px;font-size:14px}
+.work-grid,.skills-grid{grid-template-columns:1fr}
+.work,.work.featured{padding:22px}
+.section{padding:44px 0}
+.job{grid-template-columns:1fr;gap:8px;padding:20px 0}
+.when span{display:inline;margin-left:6px}
+.band .wrap{gap:9px}
+.companyline{gap:7px 16px;font-size:13px}
+footer{padding:45px 0 24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button:hover{transform:none}}
+.profile-photo{display:block;width:100%;max-width:310px;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 35%;border:2px solid #bee76b88;border-radius:20px;margin:0 auto 22px;background:#17322f;}
+@media(max-width:530px){.profile-photo{max-width:260px}}
+
+/* Project-centered storytelling */
+.project-index{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0 0 30px}
+.project-index-item{position:relative;display:flex;flex-direction:column;gap:5px;padding:16px 14px 32px;background:var(--white);border:1px solid var(--line);border-radius:12px;min-width:0}
+.project-index-item:hover{border-color:var(--green);background:#e9f0e1}
+.project-index-item strong{font-size:14px;line-height:1.3}
+.project-index-item small{font-size:12px;color:var(--muted);line-height:1.45}
+.project-index-item>span{position:absolute;bottom:10px;right:13px;color:var(--green);font-weight:700}
+.project-cases{display:grid;gap:24px}
+.project-case{scroll-margin-top:24px;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:32px;min-width:0}
+.project-featured{border-top:6px solid var(--green)}
+.case-header{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px;align-items:start;margin-bottom:24px}
+.case-company{font-size:14px;font-weight:800;color:var(--green);margin:0 0 7px}
+.case-header h3{font-size:clamp(24px,3vw,35px);line-height:1.12;letter-spacing:-.035em;margin:0 0 14px}
+.case-role{font-size:14px;font-weight:650;color:#425b51;line-height:1.5;margin-bottom:0}
+.case-role span{display:block;color:var(--muted);font-weight:500;margin-top:3px}
+.project-case h4{font-size:16px;letter-spacing:-.01em;margin:0 0 6px;line-height:1.4}
+.project-case p{font-size:14px;line-height:1.65;color:var(--muted);margin-bottom:0}
+.project-case .case-company{color:var(--green);font-weight:800;margin-bottom:8px}
+.problem{border:1px solid var(--line);border-radius:12px;background:#f1f2e8;padding:18px 20px;margin:0 0 22px}
+.team-note{display:grid;grid-template-columns:1fr;gap:16px;align-items:center;padding:16px 20px;background:var(--deep2);border-radius:12px;color:white;margin:0 0 24px}
+.team-note h4{color:white}
+.team-note p{color:#d7e5dc}
+.team-count{border-right:1px solid #ffffff38;padding:3px 15px 3px 0;text-align:center}
+.team-count strong{font-size:35px;line-height:1;color:var(--accent);display:block}
+.team-count small{display:block;color:#d8e5d8;font-size:12px;margin-top:8px}
+.flow-header{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+.flow-header h4{margin-bottom:0}
+.flow-header span{font-size:12px;color:var(--green);display:flex;align-items:center;gap:6px;font-weight:650}
+.flow-header i{width:10px;height:10px;background:#b5d983;border-radius:3px;border:1px solid #7ca86a}
+.case-flow{counter-reset:step;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.case-flow>li{counter-increment:step;border:1px solid var(--line);border-radius:10px;background:#f8f7f1;padding:13px;min-width:0}
+.case-flow>li:before{content:counter(step);display:grid;place-items:center;width:23px;height:23px;border-radius:50%;font-size:12px;background:#e4e8dd;color:var(--green);font-weight:700;margin-bottom:10px}
+.case-flow>li.my-step{border-color:#9eba87;background:#eaf2df}
+.case-flow>li.my-step:before{background:#c3e098;color:var(--ink)}
+.case-flow strong{font-size:14px;line-height:1.3;display:block;margin-bottom:5px}
+.case-flow p{font-size:12px;line-height:1.5}
+.project-case .flow-note{font-size:11px;margin:9px 0 24px;color:var(--muted)}
+.contrib-title{margin-top:4px!important;margin-bottom:10px!important}
+.contribution-list{display:grid;border-top:1px solid var(--line)}
+.contribution{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px;padding:15px 0;border-bottom:1px solid var(--line)}
+.contribution h5{font-size:15px;font-weight:750;line-height:1.4;margin:0 0 4px}
+.value{padding-left:13px;border-left:3px solid #a7c88c}
+.value b{display:block;font-size:12px;font-weight:750;color:var(--green);margin-bottom:4px}
+.future{margin:20px 0 18px;border-radius:12px;padding:17px 19px;background:#edf3e4;border:1px solid #cddcc3}
+.tech-title{margin-top:14px!important;margin-bottom:8px!important}
+.public-source{margin-top:17px!important;font-size:12px!important}
+.public-source a,.case-link{color:var(--green);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.case-link{font-size:13px}
+.vision{margin-top:18px;background:var(--deep2);color:white;border-radius:17px;padding:25px}
+.vision h3{font-size:23px;letter-spacing:-.025em;margin:0 0 10px}
+.vision p{margin:0;color:#d6e7dc;max-width:900px}
+@media(max-width:900px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr))}.case-header{grid-template-columns:1fr;gap:15px}.case-flow{grid-template-columns:repeat(3,minmax(0,1fr))}.project-case{padding:24px}.contribution{gap:15px}}
+@media(max-width:550px){.project-case{padding:18px}.project-index{grid-template-columns:1fr}.project-index-item{padding:12px 35px 12px 13px;gap:3px}.project-index-item>span{top:12px;bottom:auto}.case-flow{grid-template-columns:1fr}.case-flow>li{display:grid;grid-template-columns:23px minmax(0,1fr);column-gap:10px;padding:12px}.case-flow>li:before{grid-row:1/3;margin-bottom:0}.case-flow>li p{grid-column:2}.contribution{grid-template-columns:1fr;gap:10px}.team-note{grid-template-columns:1fr;padding:15px}.team-count{text-align:left;border-right:0;border-bottom:1px solid #ffffff38;padding:0 0 12px}.team-count strong{display:inline-block;padding-right:10px}.team-count small{display:inline-block}.flow-header{gap:6px}.vision{padding:20px}}
+
+.team-note.team-single{grid-template-columns:1fr}
+.team-scope{list-style:none;padding:0;margin:13px 0 0;display:flex;gap:7px;flex-wrap:wrap}
+.team-scope li{font-size:12px;line-height:1.4;color:#e1eee0;background:#ffffff12;border:1px solid #ffffff25;border-radius:6px;padding:6px 9px}
+.portfolio-note{font-size:13px;color:var(--muted);margin:-12px 0 22px;}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap navbar">
+<a class="brand" href="#" aria-label="Manmadharao Patibandla, home"><span class="brandmark" aria-hidden="true">MP</span><span>Manmadharao<br>Patibandla</span></a>
+<nav aria-label="Main navigation">
+<a href="#work">Projects</a><a href="#experience">Experience</a><a href="#solutions">Solutions</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact" class="navcontact">Contact</a>
+</nav>
+</div>
+</header>
+<div class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="kicker"><span class="dot" aria-hidden="true"></span> Greater Seattle Area, WA · Open to opportunities</p>
+<h1>Manmadharao<br>Patibandla</h1>
+<p class="role">Software Development Engineer</p>
+<p class="intro">I’m a software development engineer with 6+ years of combined work and internship experience. I started out working with Java applications and have since worked across full-stack development, backend services, and robotic perception. My current work at Amazon Robotics involves software that helps robotic systems understand the items they handle.</p>
+<div class="actions"><a class="button primary" href="#work">Explore project stories <span aria-hidden="true">↓</span></a><a class="button secondary" href="./Manmadharao_Patibandla_Resume.docx" download>Download resume</a></div>
+<div class="socialbar"><a href="https://github.com/Manmadha1">GitHub ↗</a><a href="https://www.linkedin.com/in/manmadharaopatibandla/">LinkedIn ↗</a><a href="https://medium.com/@manmadharao.patibandla">Medium ↗</a></div>
+</div>
+<aside class="sidecard" aria-label="Professional overview">
+<img class="profile-photo" src="./25103782-5268-4adb-b958-493579baafbf.jpg" alt="Manmadharao Patibandla" width="310" height="310" decoding="async">
+<p>Current role</p><h2>Amazon Robotics<br><span style="font-size:15px;font-weight:500;color:#c5d6cc">Software Development Engineer (Contract)</span></h2>
+<div class="sideitem"><small>Engineering focus</small><strong>Robotic perception components, computer vision integration and software validation</strong></div>
+<div class="sideitem"><small>Languages worked with</small><strong>C++ · Java · Python · Kotlin · TypeScript</strong></div>
+<div class="sideitem"><small>Interested in</small><strong>Software engineering, robotics, backend and full-stack roles</strong></div>
+</aside>
+</div>
+</div>
+<div class="band"><div class="wrap"><p>Project experience across</p><div class="companyline"><span>Amazon Robotics</span><span>Pearson</span><span>Southwest Airlines</span><span>Berkshire Hathaway</span><span>DXC Technology</span></div></div></div>
+<main id="main">
+<section id="work" class="section"><div class="wrap"><div class="section-intro"><div><p class="eyebrow">Professional projects</p><h2>What I’ve worked on</h2></div><p>Here are the projects behind my experience, what the teams were working on, and how I contributed.</p></div><div class="project-index"><a class="project-index-item" href="#amazon-robotics"><strong>Amazon Robotics</strong><small>Vulcan Stow — helping robots store products</small><span aria-hidden="true">↓</span></a><a class="project-index-item" href="#pearson"><strong>Pearson</strong><small>Software for digital learning</small><span aria-hidden="true">↓</span></a><a class="project-index-item" href="#southwest"><strong>Southwest Airlines</strong><small>Software supporting airline operations</small><span aria-hidden="true">↓</span></a><a class="project-index-item" href="#berkshire"><strong>Berkshire Hathaway</strong><small>Software supporting insurance operations</small><span aria-hidden="true">↓</span></a><a class="project-index-item" href="#dxc"><strong>DXC Technology</strong><small>Reusable software for insurance workflows</small><span aria-hidden="true">↓</span></a></div><p class="portfolio-note">Project descriptions are intentionally high-level. The examples focus on my contributions and do not include company-owned code or nonpublic technical details.</p><div class="project-cases"><article class="project-case project-featured" id="amazon-robotics">
+<div class="case-header"><div><p class="case-company">Amazon Robotics</p><h3>Vulcan Stow — helping robots store products</h3><p class="case-role">Software Development Engineer · Contract<span>May 2026 – Present · Seattle, WA</span></p></div><div class="case-intro"><h4>What the project does</h4><p>When a product arrives at a fulfillment center, it needs a place to stay until a customer orders it. Vulcan Stow helps automate putting products into storage. Before a robot can handle an item, it needs to understand what it is working with. That is where much of my work fits in.</p></div></div>
+<div class="problem"><h4>The problem</h4><p>A warehouse handles products of all shapes and sizes. A robot has to work with this variation while handling items carefully and keeping operations moving. The software needs to process camera information efficiently and deal with errors without causing unnecessary interruptions.</p></div>
+<div class="flow-header"><h4>How it works</h4><span><i></i> Areas related to my work</span></div><ol class="case-flow">
+<li><strong>Introduce an item</strong><p>A product enters the storage workflow.</p></li>
+<li class="my-step"><strong>Understand the item</strong><p>The system uses sensor information to understand what it is handling.</p></li>
+<li class="my-step"><strong>Prepare for handling</strong><p>The item is prepared for the robotic operation.</p></li>
+<li><strong>Place it into storage</strong><p>The robot moves the item into a storage compartment.</p></li>
+<li><strong>Track the item</strong><p>Inventory tracking keeps the stored product associated with a location.</p></li>
+</ol><p class="flow-note">High-level illustration. Highlighting shows areas connected to my work.</p>
+<div class="team-note team-single">
+<div><h4>The team and my part</h4><p>The robot is the result of work across a large engineering effort. I worked with a team on software related to perception, sensing, integration, testing and reliability. Other engineers work on other parts of the system. My work mainly involved the software that processes sensor information, along with the services and tests that support it.</p><ul class="team-scope"><li>Robotic automation</li><li>Perception and sensing</li><li>Software integration</li><li>Testing and reliability</li></ul></div></div>
+<h4 class="contrib-title">What I worked on</h4><div class="contribution-list">
+<div class="contribution"><div><h5>Helping the robot understand items</h5><p>I worked on existing perception software that processes images and depth information. My work included improving how detected items are represented and how information about their shape and position is handled.</p></div><div class="value"><b>Why it matters</b><p>The following software components need consistent information about the items they handle.</p></div></div>
+<div class="contribution"><div><h5>Reducing repeated code</h5><p>Several perception workflows share similar processing needs. I contributed to reorganizing common C++ functionality into reusable components, making it easier to work on shared behavior instead of maintaining separate implementations.</p></div><div class="value"><b>Why it matters</b><p>Reusable code is easier for a team to update and test.</p></div></div>
+<div class="contribution"><div><h5>Processing less unnecessary data</h5><p>Some vision operations were processing more depth data than they needed. I worked on a targeted optimization and helped check the change using performance comparisons.</p></div><div class="value"><b>Why it matters</b><p>Reducing the amount of data to process can reduce unnecessary work for the affected software component.</p></div></div>
+<div class="contribution"><div><h5>Using computing resources efficiently</h5><p>I worked on improvements related to the way machine-learning resources are used by perception software.</p></div><div class="value"><b>Why it matters</b><p>Avoiding redundant work helps the software make better use of available computing resources.</p></div></div>
+<div class="contribution"><div><h5>Making software easier to test</h5><p>I contributed to tools that let engineers use some C++ functionality from Python. I also worked on offline validation and automated tests.</p></div><div class="value"><b>Why it matters</b><p>Engineers can check selected changes without needing a live robot for every test.</p></div></div>
+<div class="contribution"><div><h5>Working with cameras and image data</h5><p>I helped investigate camera integration issues, worked on camera readiness checks, and supported software that acquires and handles images.</p></div><div class="value"><b>Why it matters</b><p>The perception software depends on receiving usable camera data.</p></div></div>
+<div class="contribution"><div><h5>Improving reliability</h5><p>I worked on image-streaming software and helped investigate how it handles interruptions and recovery.</p></div><div class="value"><b>Why it matters</b><p>Reliable image handling matters when other software depends on those images.</p></div></div>
+<div class="contribution"><div><h5>Testing changes before rollout</h5><p>I contributed to configuration validation and experimentation-related work. I also participated in regression tests, offline comparisons and reviews.</p></div><div class="value"><b>Why it matters</b><p>Testing changes in a controlled way helps teams identify unintended behavior.</p></div></div>
+<div class="contribution"><div><h5>Connecting software components</h5><p>My work also touched service integration and communication between perception and related software components.</p></div><div class="value"><b>Why it matters</b><p>Clear interfaces help different parts of a larger system work together.</p></div></div>
+<div class="contribution"><div><h5>Looking ahead</h5><p>I participated in engineering discussions about how perception and related software could support more advanced automation. My involvement was in software discussions and contributions, not ownership of an entire future robotic system.</p></div><div class="value"><b>Why it matters</b><p>Better foundations can make future engineering improvements easier to explore.</p></div></div>
+</div><div class="future"><h4>Looking ahead</h4><p>The parts I worked on are useful beyond a single software change. Reusable code, dependable camera information and careful testing can make it easier to improve an automation system over time.</p></div><h4 class="tech-title">Tools and technologies</h4><div class="tags"><span class="tag">C++</span><span class="tag">Python</span><span class="tag">Kotlin</span><span class="tag">Java</span><span class="tag">Computer vision</span><span class="tag">Stereo depth</span><span class="tag">2D/3D pose</span><span class="tag">Point clouds</span><span class="tag">CMake</span><span class="tag">GPU resources</span><span class="tag">Protocol Buffers</span><span class="tag">A/B testing</span><span class="tag">AWS CloudWatch</span></div>
+<p class="public-source"><a href="https://www.aboutamazon.com/news/operations/amazon-vulcan-robot-pick-stow-touch">Read Amazon’s public introduction to Vulcan ↗</a></p>
+</article><article class="project-case" id="pearson">
+<div class="case-header"><div><p class="case-company">Pearson</p><h3>Software for digital learning</h3><p class="case-role">Java Full Stack Developer · Contract<span>July 2024 – March 2026 · Bloomington, MN</span></p></div><div class="case-intro"><h4>What the project does</h4><p>A digital learning application has to give users information, respond to their requests and handle data behind the scenes. I worked on selected parts of those applications, from web interfaces to the services that process their requests.</p></div></div>
+<div class="problem"><h4>The problem</h4><p>The web application and backend services have to exchange information in a consistent way. Some processing happens immediately, while other tasks need to run in the background. Those pieces need to work together without making the application unnecessarily difficult to change.</p></div>
+<div class="flow-header"><h4>How it works</h4><span><i></i> Areas related to my work</span></div><ol class="case-flow">
+<li><strong>User interaction</strong><p>A learner or application user submits a request through the web interface.</p></li>
+<li class="my-step"><strong>Request handling</strong><p>Backend APIs receive and validate the request.</p></li>
+<li class="my-step"><strong>Business processing</strong><p>Services apply application logic and coordinate processing.</p></li>
+<li class="my-step"><strong>Data and events</strong><p>Database operations, messages, or cloud functions support information processing.</p></li>
+<li class="my-step"><strong>Return results</strong><p>The application returns data and updates the user interface.</p></li>
+</ol><p class="flow-note">High-level illustration. Highlighting shows areas connected to my work.</p>
+<div class="team-note team-single">
+<div><h4>The team and my part</h4><p>I worked with colleagues in software engineering, product, QA and delivery. Our work included application features, service integration, testing and releases. My own tasks were mainly related to Java services, frontend components and working with data-processing integrations.</p><ul class="team-scope"><li>Application features</li><li>Backend and frontend integration</li><li>Data processing</li><li>Testing and software delivery</li></ul></div></div>
+<h4 class="contrib-title">What I worked on</h4><div class="contribution-list">
+<div class="contribution"><div><h5>Connecting the web application and backend</h5><p>I worked on Java and Spring Boot APIs, service logic and database-access components used by application features.</p></div><div class="value"><b>Why it matters</b><p>The web application needs a consistent way to request and receive information.</p></div></div>
+<div class="contribution"><div><h5>Handling background processing</h5><p>I contributed to messaging and cloud-based processing tasks using Kafka, Java and AWS-related services.</p></div><div class="value"><b>Why it matters</b><p>Not every task needs to make a user wait for an immediate response.</p></div></div>
+<div class="contribution"><div><h5>Working on application integrations</h5><p>I supported integration tasks involving application services and cloud components, including troubleshooting when those parts did not behave as expected.</p></div><div class="value"><b>Why it matters</b><p>Different software components need to exchange information reliably.</p></div></div>
+<div class="contribution"><div><h5>Building reusable interface components</h5><p>I worked on Angular and React components, forms, navigation and API integration.</p></div><div class="value"><b>Why it matters</b><p>Reusing familiar interface patterns makes it easier to maintain the application.</p></div></div>
+<div class="contribution"><div><h5>Working on data and error handling</h5><p>I contributed to SQL queries, input validation, error handling, logs and testing.</p></div><div class="value"><b>Why it matters</b><p>These details help engineers investigate problems and make application behavior more predictable.</p></div></div>
+</div><div class="future"><h4>Looking ahead</h4><p>As the applications change, clear APIs and reusable components make it easier to add features and adapt to new data and integration requirements.</p></div><h4 class="tech-title">Tools and technologies</h4><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">Kafka</span><span class="tag">AWS Lambda</span><span class="tag">Amazon S3</span><span class="tag">React</span><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">MySQL</span><span class="tag">Node.js</span><span class="tag">Jenkins</span><span class="tag">Postman</span></div>
+</article><article class="project-case" id="southwest">
+<div class="case-header"><div><p class="case-company">Southwest Airlines</p><h3>Software supporting airline operations</h3><p class="case-role">Java Full Stack Developer · Contract<span>September 2023 – June 2024 · Irving, TX</span></p></div><div class="case-intro"><h4>What the project does</h4><p>Airlines use software to organize information about their operations and customers. My work was on enterprise application components that process, retrieve and display this information, rather than on running airline operations themselves.</p></div></div>
+<div class="problem"><h4>The problem</h4><p>Information needs to move between web interfaces, services and databases. If the application retrieves data slowly or different parts disagree on what the data looks like, even a simple workflow becomes harder to use.</p></div>
+<div class="flow-header"><h4>How it works</h4><span><i></i> Areas related to my work</span></div><ol class="case-flow">
+<li><strong>Application interaction</strong><p>A user accesses an application feature or requests information.</p></li>
+<li class="my-step"><strong>API request</strong><p>A backend endpoint receives and processes the request.</p></li>
+<li class="my-step"><strong>Data retrieval</strong><p>Services read or update relevant information.</p></li>
+<li class="my-step"><strong>Application response</strong><p>The service returns structured results.</p></li>
+<li class="my-step"><strong>Display information</strong><p>The web interface presents results and maintains application state.</p></li>
+</ol><p class="flow-note">High-level illustration. Highlighting shows areas connected to my work.</p>
+<div class="team-note team-single">
+<div><h4>The team and my part</h4><p>I worked with product owners, engineers and QA on application changes, integration work, reviews and testing. My contributions were mainly in backend Java components, database access and React-based interfaces.</p><ul class="team-scope"><li>Application development</li><li>Data access</li><li>Web interfaces</li><li>Integration and testing</li></ul></div></div>
+<h4 class="contrib-title">What I worked on</h4><div class="contribution-list">
+<div class="contribution"><div><h5>Working on the backend</h5><p>I contributed to Java and Spring Boot application modules and REST API integration, including business logic and data access.</p></div><div class="value"><b>Why it matters</b><p>Services give the application a consistent way to retrieve and process information.</p></div></div>
+<div class="contribution"><div><h5>Working with data</h5><p>I worked on SQL queries and data-modeling tasks involving relational and NoSQL databases.</p></div><div class="value"><b>Why it matters</b><p>The right data-access approach helps applications retrieve the information they need.</p></div></div>
+<div class="contribution"><div><h5>Turning interface designs into components</h5><p>I worked on React and TypeScript components, reusable models and backend API calls.</p></div><div class="value"><b>Why it matters</b><p>Users need interfaces that present information clearly and respond to their actions.</p></div></div>
+<div class="contribution"><div><h5>Organizing application state and navigation</h5><p>I contributed to application navigation, state management and techniques for improving rendering and loading.</p></div><div class="value"><b>Why it matters</b><p>These changes can make web applications easier to use and maintain.</p></div></div>
+<div class="contribution"><div><h5>Investigating application issues</h5><p>I helped diagnose frontend and backend defects, validate changes and document integration behavior.</p></div><div class="value"><b>Why it matters</b><p>Finding problems before release helps the team avoid regressions.</p></div></div>
+</div><div class="future"><h4>Looking ahead</h4><p>Reusable interfaces and well-defined service contracts help teams adapt applications when operational needs change.</p></div><h4 class="tech-title">Tools and technologies</h4><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Redux</span><span class="tag">REST APIs</span><span class="tag">DynamoDB</span><span class="tag">SQL</span><span class="tag">Hibernate</span><span class="tag">Figma</span><span class="tag">Postman</span><span class="tag">Git</span></div>
+</article><article class="project-case" id="berkshire">
+<div class="case-header"><div><p class="case-company">Berkshire Hathaway</p><h3>Software supporting insurance operations</h3><p class="case-role">Software Developer · Contract<span>January 2022 – June 2023 · Irving, TX</span></p></div><div class="case-intro"><h4>What the project does</h4><p>An insurance business needs to organize policy and claims information and process related records. I worked on software components that help those applications exchange, process and present information.</p></div></div>
+<div class="problem"><h4>The problem</h4><p>Insurance-related applications depend on consistent records and dependable data processing. Different modules need to work together without introducing inconsistencies, particularly when business processes involve multiple steps.</p></div>
+<div class="flow-header"><h4>How it works</h4><span><i></i> Areas related to my work</span></div><ol class="case-flow">
+<li><strong>Business request</strong><p>A policy, claim, or customer-related workflow initiates a request.</p></li>
+<li class="my-step"><strong>Validate request</strong><p>Backend services validate information and apply business rules.</p></li>
+<li class="my-step"><strong>Process transaction</strong><p>Application logic reads or updates records.</p></li>
+<li class="my-step"><strong>Coordinate data</strong><p>REST integrations or scheduled batch processes exchange information.</p></li>
+<li class="my-step"><strong>Display results</strong><p>Application components present data and processing results.</p></li>
+</ol><p class="flow-note">High-level illustration. Highlighting shows areas connected to my work.</p>
+<div class="team-note team-single">
+<div><h4>The team and my part</h4><p>The wider development effort included application services, data processing, interfaces, testing and integration. My work covered selected backend services, database operations, recurring processing and user-facing components.</p><ul class="team-scope"><li>Insurance application services</li><li>Data handling</li><li>Application integration</li><li>Testing and delivery</li></ul></div></div>
+<h4 class="contrib-title">What I worked on</h4><div class="contribution-list">
+<div class="contribution"><div><h5>Working on insurance application services</h5><p>I contributed to Java and Spring Boot components and REST APIs used by enterprise application workflows.</p></div><div class="value"><b>Why it matters</b><p>Reusable service interfaces help different application modules work together.</p></div></div>
+<div class="contribution"><div><h5>Handling relational data</h5><p>I worked with Hibernate, JPA and SQL on database operations and queries.</p></div><div class="value"><b>Why it matters</b><p>Applications need dependable access to business records.</p></div></div>
+<div class="contribution"><div><h5>Supporting recurring data processing</h5><p>I contributed to batch-processing activities, business-rule validation, error handling and service integrations.</p></div><div class="value"><b>Why it matters</b><p>Repeatable processing makes recurring record-handling tasks easier to manage.</p></div></div>
+<div class="contribution"><div><h5>Working on web application components</h5><p>I contributed to reusable React components, state management and asynchronous API integration.</p></div><div class="value"><b>Why it matters</b><p>The frontend is how users interact with the information handled by backend services.</p></div></div>
+<div class="contribution"><div><h5>Supporting testing and delivery</h5><p>I helped test and troubleshoot application changes and contributed to documentation and deployment activities.</p></div><div class="value"><b>Why it matters</b><p>Those tasks help teams identify errors and maintain software over time.</p></div></div>
+</div><div class="future"><h4>Looking ahead</h4><p>Changes in business requirements are easier to accommodate when services and data-processing components are reusable and maintainable.</p></div><h4 class="tech-title">Tools and technologies</h4><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Hibernate</span><span class="tag">JPA</span><span class="tag">SQL</span><span class="tag">REST APIs</span><span class="tag">Batch processing</span><span class="tag">React</span><span class="tag">Redux</span><span class="tag">Node.js</span><span class="tag">Git</span><span class="tag">CI/CD</span></div>
+</article><article class="project-case" id="dxc">
+<div class="case-header"><div><p class="case-company">DXC Technology</p><h3>Reusable software for insurance workflows</h3><p class="case-role">Software Developer · Previously Software Development Intern<span>March 2020 – December 2021 · Hyderabad, India</span></p></div><div class="case-intro"><h4>What the project does</h4><p>Insurance applications often need similar functions for receiving, checking and processing information. At DXC, I worked on components designed for reuse across application workflows. This is also where I began my professional journey as a software development intern.</p></div></div>
+<div class="problem"><h4>The problem</h4><p>If similar work is implemented separately in every application, teams end up maintaining repeated code. Reusable components can make it easier to introduce changes consistently.</p></div>
+<div class="flow-header"><h4>How it works</h4><span><i></i> Areas related to my work</span></div><ol class="case-flow">
+<li><strong>Business input</strong><p>An application receives information used in an insurance workflow.</p></li>
+<li class="my-step"><strong>Service interface</strong><p>Java-based REST components handle incoming requests.</p></li>
+<li class="my-step"><strong>Reusable business logic</strong><p>Modular components process and validate information.</p></li>
+<li class="my-step"><strong>Database integration</strong><p>Relational data is accessed or updated through persistence components.</p></li>
+<li class="my-step"><strong>Validate behavior</strong><p>Frontend integration and automated tests help verify functionality.</p></li>
+</ol><p class="flow-note">High-level illustration. Highlighting shows areas connected to my work.</p>
+<div class="team-note team-single">
+<div><h4>The team and my part</h4><p>I started with supervised internship work, then moved into a software developer role. The wider project involved backend components, databases, web integration and testing. My assigned work focused on individual components and validation tasks.</p><ul class="team-scope"><li>Reusable Java components</li><li>Database and service integration</li><li>Interface integration</li><li>Testing and delivery</li></ul></div></div>
+<h4 class="contrib-title">What I worked on</h4><div class="contribution-list">
+<div class="contribution"><div><h5>Working on reusable Java components</h5><p>I contributed to Java and Spring Boot components using object-oriented programming and modular approaches.</p></div><div class="value"><b>Why it matters</b><p>Common functionality can be shared instead of recreated separately.</p></div></div>
+<div class="contribution"><div><h5>Connecting services and databases</h5><p>I worked on REST interfaces, relational database access, validation and SQL queries.</p></div><div class="value"><b>Why it matters</b><p>Application components need a reliable way to exchange and retrieve information.</p></div></div>
+<div class="contribution"><div><h5>Helping with integration and testing</h5><p>I contributed to frontend integration, unit tests, debugging, documentation and build-related activities.</p></div><div class="value"><b>Why it matters</b><p>Testing and documentation help the team understand and maintain changes.</p></div></div>
+<div class="contribution"><div><h5>Learning through my internship</h5><p>From March to August 2020, my internship involved structured training and supervised practice with Java, SQL, web applications, debugging and testing. I then worked as a software developer from September 2020 to December 2021.</p></div><div class="value"><b>Why it matters</b><p>The internship helped me develop the foundations I used during my subsequent software roles.</p></div></div>
+</div><div class="future"><h4>Looking ahead</h4><p>Reusable components and consistent interfaces provide a foundation for supporting additional insurance workflows without repeating the same development effort.</p></div><h4 class="tech-title">Tools and technologies</h4><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring MVC</span><span class="tag">Spring Data JPA</span><span class="tag">Hibernate</span><span class="tag">IBM DB2</span><span class="tag">SQL</span><span class="tag">REST APIs</span><span class="tag">React</span><span class="tag">JUnit</span><span class="tag">Mockito</span><span class="tag">Maven</span><span class="tag">Jenkins</span></div>
+</article></div></div></section>
+<section id="experience" class="section"><div class="wrap"><div class="section-intro"><div><p class="eyebrow">Career history</p><h2>Professional experience</h2></div><p>Software experience across robotics, education, aviation, and insurance.</p></div><div class="experience"><article class="job"><div class="when">May 2026 – Present<span>Seattle, WA</span></div><div><h3>Amazon Robotics</h3><p class="jobrole">Software Development Engineer · Contract</p><a class="case-link" href="#amazon-robotics">View project contribution ↗</a></div></article><article class="job"><div class="when">Jul 2024 – Mar 2026<span>Bloomington, MN</span></div><div><h3>Pearson</h3><p class="jobrole">Java Full Stack Developer · Contract</p><a class="case-link" href="#pearson">View project contribution ↗</a></div></article><article class="job"><div class="when">Sep 2023 – Jun 2024<span>Irving, TX</span></div><div><h3>Southwest Airlines</h3><p class="jobrole">Java Full Stack Developer · Contract</p><a class="case-link" href="#southwest">View project contribution ↗</a></div></article><article class="job"><div class="when">Jan 2022 – Jun 2023<span>Irving, TX</span></div><div><h3>Berkshire Hathaway</h3><p class="jobrole">Software Developer · Contract</p><a class="case-link" href="#berkshire">View project contribution ↗</a></div></article><article class="job"><div class="when">Sep 2020 – Dec 2021<span>Hyderabad, India</span></div><div><h3>DXC Technology</h3><p class="jobrole">Software Developer</p><a class="case-link" href="#dxc">View project contribution ↗</a></div></article><article class="job"><div class="when">Mar 2020 – Aug 2020<span>Hyderabad, India</span></div><div><h3>DXC Technology</h3><p class="jobrole">Software Development Intern</p><a class="case-link" href="#dxc">View project contribution ↗</a></div></article></div></div></section>
+<section id="solutions" class="section"><div class="wrap"><div class="section-intro"><div><p class="eyebrow">How I can contribute</p><h2>Areas where I can contribute</h2></div><p>These are areas where I have practical experience and would like to contribute in my next role.</p></div><div class="skills-grid"><article class="skill"><h3>Robotic automation</h3><p>Work on perception software and its integration with other parts of a robotic system.</p></article><article class="skill"><h3>Computer vision</h3><p>Help with image and depth processing, camera integration and computer vision components.</p></article><article class="skill"><h3>Performance optimization</h3><p>Investigate where software spends time and help improve individual operations.</p></article><article class="skill"><h3>Backend &amp; distributed systems</h3><p>Work on backend services, API integration, messaging and data-handling workflows.</p></article><article class="skill"><h3>Full-stack applications</h3><p>Work on web interfaces and connect them with backend services.</p></article><article class="skill"><h3>Software reliability</h3><p>Help investigate problems, test changes, and make software easier to maintain.</p></article></div><div class="vision"><h3>Where I want to contribute next</h3><p>I want to keep growing as a software engineer and contribute to teams that build useful products. I’m especially interested in robotics, computer vision, backend systems, and cloud applications. My goal is to understand problems more independently, develop practical solutions, and get better at explaining and validating the work I do.</p></div></div></section>
+<section id="skills" class="section">
+<div class="wrap">
+<div class="section-intro"><div><p class="eyebrow">Technical toolkit</p><h2>Skills &amp; technologies</h2></div><p>Tools I have used across different roles. My experience varies by technology, and I’m continuing to learn.</p></div>
+<div class="skills-grid">
+<article class="skill"><h3>Programming</h3><p>C++, Java, Python, Kotlin, JavaScript, TypeScript, SQL</p></article>
+<article class="skill"><h3>Robotics &amp; vision</h3><p>Image segmentation, stereo depth, pose estimation, point clouds, calibration, camera integration</p></article>
+<article class="skill"><h3>Backend engineering</h3><p>Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Node.js, REST APIs, Protocol Buffers</p></article>
+<article class="skill"><h3>Distributed systems</h3><p>Microservices, Kafka, event-driven architecture, asynchronous communication, workflow orchestration</p></article>
+<article class="skill"><h3>Frontend</h3><p>React, Angular, Redux, TypeScript, HTML, CSS, Bootstrap</p></article>
+<article class="skill"><h3>Cloud &amp; data</h3><p>AWS Lambda, S3, EC2, ECS, API Gateway, CloudWatch, MySQL, DB2, DynamoDB</p></article>
+<article class="skill"><h3>Testing &amp; validation</h3><p>Unit and integration testing, regression testing, replay testing, benchmarking, JUnit, Mockito, Postman</p></article>
+<article class="skill"><h3>Build &amp; delivery</h3><p>CMake, Maven, Jenkins, Git, GitHub, GitLab, CI/CD, feature flags</p></article>
+<article class="skill"><h3>Reliability &amp; performance</h3><p>Latency profiling, observability, configuration management, timeout handling, debugging, fault recovery</p></article>
+</div>
+</div>
+</section>
+<section id="about" class="section">
+<div class="wrap">
+<div class="section-intro"><div><p class="eyebrow">About me</p><h2>Building across domains</h2></div></div>
+<div class="about-grid">
+<div><p>I began my career working with Java and enterprise applications. Moving into robotics gave me a different perspective on software: the code is connected to a physical system, and a change in one component can affect what happens elsewhere. I enjoy learning how these parts work together.</p><p>I’m continuing to strengthen my programming and problem-solving skills in C++, Python, data structures, system design and robotics. I also use AI-assisted development tools when working with codebases, and review and test changes as part of the engineering process.</p><p>I’m looking for opportunities to learn from experienced teammates, take on engineering challenges, and keep building my technical skills.</p></div>
+<div class="education"><p class="eyebrow">Education</p><h3>Master of Science in Information Technology Management</h3><p>Concordia University, St. Paul</p><h3>Bachelor of Technology</h3><p>Bapatla Engineering College, India</p></div>
+</div>
+</div>
+</section>
+</main>
+<footer id="contact">
+<div class="wrap">
+<div class="footgrid"><div><p class="eyebrow">Get in touch</p><h2>Let’s connect.</h2><p>Open to software engineering opportunities in robotics, computer vision, backend systems and full-stack development.</p><div class="actions"><a class="button primary" href="mailto:manmadharao.patibandla@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button secondary" href="./Manmadharao_Patibandla_Resume.docx" download>Download resume</a></div></div>
+<div class="contact-list"><a href="mailto:manmadharao.patibandla@gmail.com"><span>manmadharao.patibandla@gmail.com</span><span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/manmadharaopatibandla/"><span>LinkedIn</span><span aria-hidden="true">↗</span></a><a href="https://github.com/Manmadha1"><span>GitHub</span><span aria-hidden="true">↗</span></a><a href="https://medium.com/@manmadharao.patibandla"><span>Medium</span><span aria-hidden="true">↗</span></a></div></div>
+<p class="copyright">© 2026 Manmadharao Patibandla · Professional portfolio</p>
+</div>
+</footer>
+</body>
+</html>
